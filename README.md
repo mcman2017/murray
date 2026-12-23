@@ -4,7 +4,7 @@ One cognitive agent built from all four Gemini 4 models, each doing the job of a
 "5 Sigma" problem statement: show that the sum of the parts is greater than any single model, on messy cases, and
 say honestly where it still fails.
 
-The live demo ran in my home lab until a fire destroyed the hardware on 13 December 2026. The screenshots in `docs/` and the exported results in `results/` are from that demo.
+The live demo ran in the Blue Sail Technologies hybrid cloud / AI frontier sandbox and enterprise testing environment until a fire destroyed the hardware on 13 December 2026. The screenshots in `docs/` and the exported results in `results/` are from that demo.
 
 ![The same request sent to one Gemini 4 model and to Murray: the single model delivers a clipped image and says so, Murray delivers one that passed inspection](docs/side-by-side.png)
 
