@@ -4,7 +4,7 @@ One cognitive agent built from all four Gemini 4 models, each doing the job of a
 "5 Sigma" problem statement: show that the sum of the parts is greater than any single model, on messy cases, and
 say honestly where it still fails.
 
-Live demo: https://clam-book.com
+The live demo ran in the Blue Sail Technologies hybrid cloud / AI frontier sandbox and enterprise testing environment and is now offline. The screenshots in `docs/` show it, and the evaluation results are in `eval/results/`.
 
 ![The same request sent to one Gemini 4 model and to Murray: the single model delivers a clipped image and says so, Murray delivers one that passed inspection](docs/side-by-side.png)
 
